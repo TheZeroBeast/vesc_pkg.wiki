@@ -119,9 +119,9 @@ The source code is explicit about config push policy:
 
 That means you should not expect a master save to redefine a slave's identity from scratch.
 
-## When a slave shows the simplified UI
+## Slave simplified UI
 
-The package UI switches to a dedicated **Node Slave** page when the node is acting as a slave.
+The package UI displays a dedicated **Node Slave** page when the node is acting as a slave.
 
 That is expected behavior.
 
@@ -130,7 +130,6 @@ The simplified page is a safeguard so you do not accidentally try to maintain an
 ## Best practices
 
 - Keep exactly one master per lighting group.
-- Do not point a slave's **Master CAN-ID** at itself.
 - Keep CAN IDs documented.
 - Use **Read Config** after major topology changes.
 - After changing topology, test target assignment one strip at a time.
